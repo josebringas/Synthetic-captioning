@@ -1,9 +1,9 @@
-# LoRA Captioner — Flux Dataset Auto-Captioning
+# LoRA Captioner: Flux Dataset Auto-Captioning
 
 Automated caption generator for Flux LoRA training datasets.  
 Uses **Claude Sonnet** (via Replicate) as the vision-language model to produce structured, length-varied captions per image sample.
 
-Built as part of a LoRA training pipeline for a fictional pro tennis player identity model. Full write-up: [link]
+Built as part of a LoRA training pipeline for a fictional pro tennis player identity model. Full write-up: [https://josedoesmagic.com/captioning-image-gen.html]
 
 ---
 
@@ -21,7 +21,7 @@ The caption format follows this token schema:
 [trigger word], [shot framing], [camera angle], [clothing], [expression], [lighting], [background]
 ```
 
-Caption length diversity is intentional — it mirrors the findings of an Adobe research paper showing that mixing "lazy" (short) and "rich" (detailed) captions during training reduces aesthetic and alignment trade-offs in the diffusion model.
+Caption length diversity replicates the findings of an Adobe research paper showing that mixing "lazy" (short) and "rich" (detailed) captions during training reduces aesthetic and alignment trade-offs in the diffusion model.
 
 ---
 
@@ -79,7 +79,7 @@ export REPLICATE_API_TOKEN=your_token_here
 set REPLICATE_API_TOKEN=your_token_here
 ```
 
-> ⚠️ Never hardcode your token in the script or commit it to Git.
+> Heads-up: Never hardcode your token in the script or commit it to Git.
 
 ### 6. Add your images
 
