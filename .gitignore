@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset — never commit your images or captions
+dataset/
+
+# Environment / secrets — never commit your API token
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
